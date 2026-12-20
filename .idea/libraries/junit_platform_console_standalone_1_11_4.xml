@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="junit-platform-console-standalone-1.11.4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/junit-platform-console-standalone-1.11.4.jar!/" />
+      <root url="file://$PROJECT_DIR$/../OPR_UE04_MC25_S2510237004/MyDoubleLinkedList.jar" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../OPR_UE04_MC25_S2510237004/MyDoubleLinkedList.jar" recursive="false" />
+  </library>
+</component>
